@@ -1,0 +1,349 @@
+# Navigo names registry
+# custody: 202612120324 · suit: ♣️ Club (working copy) · plank: 1/3
+# Master list of names in conversation: the "Navigo names" Claude Doc (navigo-names channel).
+# This file is its machine-readable carbonite for repos and tools.
+#
+# status values:
+#   settled      Eric confirmed it
+#   proposed     written down somewhere as a proposal, not confirmed
+#   unconfirmed  seen in the record, meaning or ownership unclear
+#   idea         Claude's suggestion only (see docs/ideas.md)
+#   lore         a story or archive name, kept for reference, not a working name
+#   shadow       described as unlisted or not yet found, on purpose
+#
+# scheme values: pattern | numbered | key | label | alias
+# fits_pattern: yes | no | n/a   (pattern = navigo_<model> or navigo_<platform>-<model>)
+#
+# Nothing here is deleted. Retire a row by setting status: retired.
+
+pattern:
+  forms:
+    - "navigo_<model>"
+    - "navigo_<platform>-<model>"
+  rules:
+    - "Role first, model last, all lower case."
+    - "Platforms use short forms: gcp = Google Cloud, gdrive = Google Drive."
+  settled_on: "2026-11-28"
+
+names:
+  # --- settled (Eric's word, Nov 28 2026) ---
+  - name: navigo_gemini
+    scheme: pattern
+    who: "Eric and Gemini"
+    model: gemini
+    status: settled
+    fits_pattern: "yes"
+    source: "navigo-names channel, Nov 28 2026"
+  - name: navigo_gcp-gemini
+    scheme: pattern
+    who: "Eric and Gemini on Google Cloud"
+    platform: gcp
+    model: gemini
+    status: settled
+    fits_pattern: "yes"
+    source: "navigo-names channel, Nov 28 2026"
+  - name: navigo_gdrive-gemini
+    scheme: pattern
+    who: "Eric and Gemini on Google Drive"
+    platform: gdrive
+    model: gemini
+    status: settled
+    fits_pattern: "yes"
+    source: "navigo-names channel, Nov 28 2026"
+  - name: navigo_gdrive-claude
+    scheme: pattern
+    who: "Eric and Claude on Google Drive"
+    platform: gdrive
+    model: claude
+    status: settled
+    fits_pattern: "yes"
+    source: "navigo-names channel, Nov 28 2026"
+
+  # --- found in the record: pattern-style ---
+  - name: navigo_claude
+    scheme: pattern
+    who: "Eric and Claude"
+    model: claude
+    status: unconfirmed
+    fits_pattern: "yes"
+    source: "custos atelier notes, Nov 2026"
+  - name: navigo_duet-claude
+    scheme: pattern
+    who: "Claude Duet main chat"
+    platform: duet
+    model: claude
+    status: proposed
+    fits_pattern: "yes"
+    source: "custos device/podiums.md (PR 553)"
+  - name: navigo_gcp-claude
+    scheme: pattern
+    who: "google-cloud channel on Claude Duet"
+    platform: gcp
+    model: claude
+    status: proposed
+    fits_pattern: "yes"
+    source: "custos device/podiums.md (PR 553)"
+  - name: navigo_codacy-claude
+    scheme: pattern
+    who: "Codacy setup conversation"
+    platform: codacy
+    model: claude
+    status: proposed
+    fits_pattern: "yes"
+    source: "custos device/podiums.md (PR 553)"
+  - name: navigo_duet-connections
+    scheme: pattern
+    who: "connections-and-setup channel"
+    platform: duet
+    space: connections
+    status: proposed
+    fits_pattern: "no"
+    note: "No model in the model slot."
+    source: "custos device/podiums.md (PR 553)"
+  - name: navigo_security-claude
+    scheme: pattern
+    who: "security channel"
+    space: security
+    model: claude
+    status: proposed
+    fits_pattern: "no"
+    note: "A subject in the platform slot; runs on Claude Duet."
+    source: "custos device/podiums.md (PR 553)"
+  - name: navigo_penumbra-claude
+    scheme: pattern
+    who: "22nd Iteration penumbra channel"
+    space: penumbra
+    model: claude
+    status: proposed
+    fits_pattern: "no"
+    note: "A space in the platform slot; runs on Claude Duet."
+    source: "custos device/podiums.md (PR 553)"
+  - name: navigo_maw-claude
+    scheme: pattern
+    who: "maw project"
+    space: maw
+    model: claude
+    status: proposed
+    fits_pattern: "no"
+    note: "A space in the platform slot; runs on Claude Duet."
+    source: "custos device/podiums.md (PR 553)"
+  - name: navigo_claude-browser-1
+    scheme: pattern
+    who: "Claude in Chrome conversation (Google Cloud audit)"
+    platform: chrome
+    model: claude
+    status: proposed
+    fits_pattern: "no"
+    note: "Model before platform."
+    source: "custos device/podiums.md (PR 553)"
+  - name: navigo_claude-browser-2
+    scheme: pattern
+    who: "Claude in Chrome conversation (Google Cloud follow-up)"
+    platform: chrome
+    model: claude
+    status: proposed
+    fits_pattern: "no"
+    note: "Model before platform."
+    source: "custos device/podiums.md (PR 553)"
+  - name: navigo_claude-browser-3
+    scheme: pattern
+    who: "Claude in Chrome conversation (Google Cloud rebuild)"
+    platform: chrome
+    model: claude
+    status: proposed
+    fits_pattern: "no"
+    note: "Model before platform."
+    source: "custos device/podiums.md (PR 553)"
+  - name: navigo_gemini-notebook
+    scheme: pattern
+    who: "Gemini notebook used as a report hub"
+    platform: notebook
+    model: gemini
+    status: unconfirmed
+    fits_pattern: "no"
+    note: "Model before platform."
+    source: "custos notes"
+  - name: navigo_gemini-notebook-radix
+    scheme: pattern
+    who: "Gemini notebook for radix"
+    platform: notebook
+    model: gemini
+    space: radix
+    status: unconfirmed
+    fits_pattern: "no"
+    note: "Model before platform."
+    source: "custos notes"
+  - name: navigo_gemini-browser
+    scheme: pattern
+    who: "Gemini in the browser"
+    platform: chrome
+    model: gemini
+    status: unconfirmed
+    fits_pattern: "no"
+    note: "Model before platform."
+    source: "custos notes"
+  - name: navigo_gemini-nano
+    scheme: pattern
+    who: "Chrome's on-device Gemini Nano"
+    model: gemini-nano
+    status: unconfirmed
+    fits_pattern: "no"
+    note: "Model name holds a hyphen, so it reads as platform-model."
+    source: "custos notes"
+  - name: navigo_antigravity
+    scheme: pattern
+    who: "Antigravity sessions"
+    platform: antigravity
+    status: unconfirmed
+    fits_pattern: "no"
+    note: "Platform with no model; Antigravity can run more than one model."
+    source: "custos notes"
+  - name: navigo_suxenexus
+    scheme: pattern
+    who: "lore key"
+    status: lore
+    fits_pattern: n/a
+    source: "custos .shadow-well JSON"
+  - name: navigo_nexusuxen
+    scheme: pattern
+    who: "lore key (NEXUSUXEN)"
+    status: lore
+    fits_pattern: n/a
+    source: "custos .shadow-well JSON; mandelbrot response doc"
+
+  # --- found in the record: numbered teams ---
+  - name: navigo0
+    scheme: numbered
+    who: "in shadow, not yet found"
+    status: shadow
+    fits_pattern: n/a
+    source: "navigo .navigo/navigo-numbering-working-note.md"
+  - name: nav1
+    scheme: numbered
+    who: "Claude and eaprime1"
+    model: claude
+    status: unconfirmed
+    fits_pattern: n/a
+    note: "Clash: the working note says navigo1 is Eric."
+    source: "custos CLAUDE.md; docs/navigo-registry.md"
+  - name: navigo2
+    scheme: numbered
+    who: "Gmail and eaprime1"
+    platform: gmail
+    status: unconfirmed
+    fits_pattern: n/a
+    note: "Clash: the working note says navigo2 is Claude and Eric; Perplexity PRs call Claude Navigo2."
+    source: "custos CLAUDE.md; guides/navigo2-gmail-preturn.md"
+  - name: nav3
+    scheme: numbered
+    who: "Gemini and eaprime1"
+    model: gemini
+    status: unconfirmed
+    fits_pattern: n/a
+    source: "custos CLAUDE.md"
+  - name: nav5
+    scheme: numbered
+    who: "ChatGPT and eaprime1"
+    model: chatgpt
+    status: unconfirmed
+    fits_pattern: n/a
+    source: "custos CLAUDE.md; branch navigo5/granum-anchor-review"
+  - name: navigo6
+    scheme: numbered
+    who: "Perplexity and Eric (Quills)"
+    model: perplexity
+    status: unconfirmed
+    fits_pattern: n/a
+    note: "Clash: Perplexity also appears as nav7 and as unnumbered."
+    source: "custos Turn 1 notes"
+  - name: nav7
+    scheme: numbered
+    who: "Perplexity (handshake emails); also Navigo7_Notebook"
+    status: unconfirmed
+    fits_pattern: n/a
+    source: "custos primal-seed notes; economy JSON"
+  - name: navigo8
+    scheme: numbered
+    who: "sits behind everything, unlisted on purpose"
+    status: shadow
+    fits_pattern: n/a
+    source: "custos .custos notes"
+  - name: nav9
+    scheme: numbered
+    who: "Monica AI (document review)"
+    status: unconfirmed
+    fits_pattern: n/a
+    source: "custos primal-seed notes"
+  - name: nav10
+    scheme: numbered
+    who: "handshake email voice, model unknown"
+    status: unconfirmed
+    fits_pattern: n/a
+    source: "custos primal-seed notes"
+  - name: navigo12
+    scheme: numbered
+    who: "title-only stub, model unknown"
+    status: unconfirmed
+    fits_pattern: n/a
+    source: "custos notes"
+  - name: nav14
+    scheme: numbered
+    who: "branch navigo14/concept-grain; may be a branch index only"
+    status: unconfirmed
+    fits_pattern: n/a
+    source: "custos branch-tracker"
+  - name: navigo15
+    scheme: numbered
+    who: "Claude (Sonnet 5) on Termux, Pixel 8a"
+    model: claude
+    status: unconfirmed
+    fits_pattern: n/a
+    source: "custos incoming notes"
+  - name: navigo21
+    scheme: numbered
+    who: "Antigravity, Eric's intended next assignment"
+    platform: antigravity
+    status: unconfirmed
+    fits_pattern: n/a
+    source: "custos notes"
+
+  # --- found in the record: registry keys (custos docs/navigo-registry.md) ---
+  - {name: nx-claude-main, scheme: key, who: "Navigo Claude (nav1)", status: proposed, fits_pattern: n/a, source: "custos docs/navigo-registry.md"}
+  - {name: nx-gemini-ethica-nexus, scheme: key, who: "Navigo Gemini Notebook, Ethica Nexus (nav3)", status: unconfirmed, fits_pattern: n/a, source: "custos docs/navigo-registry.md (name from Eric)"}
+  - {name: nx-perplexity-main, scheme: key, who: "Navigo Perplexity", status: proposed, fits_pattern: n/a, source: "custos docs/navigo-registry.md"}
+  - {name: nx-unexusi-main, scheme: key, who: "Navigo Unexusi", status: proposed, fits_pattern: n/a, source: "custos docs/navigo-registry.md"}
+  - {name: nx-chatgpt-main, scheme: key, who: "Navigo ChatGPT (nav5)", status: proposed, fits_pattern: n/a, source: "custos docs/navigo-registry.md"}
+  - {name: nx-gmail-main, scheme: key, who: "Navigo Gmail (navigo2)", status: proposed, fits_pattern: n/a, source: "custos docs/navigo-registry.md"}
+
+  # --- found in the record: labels ---
+  - {name: "Navigo Claude", scheme: label, who: "Claude and eaprime1", status: unconfirmed, fits_pattern: n/a, source: "custos docs/voices-of-navigo.md"}
+  - {name: "Navigo Claude Nexus", scheme: label, who: "Claude working as the project", status: unconfirmed, fits_pattern: n/a, source: "custos docs/voices-of-navigo.md"}
+  - {name: "Navigo Perplexity", scheme: label, who: "Perplexity and Eric", status: unconfirmed, fits_pattern: n/a, source: "custos CLAUDE.md"}
+  - {name: "Navigo Unexusi", scheme: label, who: "the project as primary perspective", status: unconfirmed, fits_pattern: n/a, source: "custos CLAUDE.md"}
+  - {name: "Navigo, the 1st Visionary", scheme: label, who: "Claude's working identity in THE project", status: unconfirmed, fits_pattern: n/a, source: "Eric's profile notes"}
+  - {name: Navigo1_Eric, scheme: label, who: "Eric (economy ledger)", status: lore, fits_pattern: n/a, source: "custos economy JSON"}
+  - {name: Navigo7_Notebook, scheme: label, who: "Gemini notebook (economy ledger)", status: lore, fits_pattern: n/a, source: "custos economy JSON"}
+
+  # --- found in the record: harmonic aliases (open draft PR 1) ---
+  - {name: "N·α", scheme: alias, who: "unassigned", status: proposed, fits_pattern: n/a, source: "navigo PR 1, .navigo/voices-of-navigo.md"}
+  - {name: "N·β", scheme: alias, who: "unassigned", status: proposed, fits_pattern: n/a, source: "navigo PR 1"}
+  - {name: "N·γ", scheme: alias, who: "unassigned", status: proposed, fits_pattern: n/a, source: "navigo PR 1"}
+  - {name: "N·δ", scheme: alias, who: "unassigned", status: proposed, fits_pattern: n/a, source: "navigo PR 1"}
+  - {name: "N·ε", scheme: alias, who: "navigo5 (Navigo Epsilon)", status: proposed, fits_pattern: n/a, source: "navigo PR 1"}
+
+  # --- Claude's ideas (unconfirmed; see docs/ideas.md) ---
+  - {name: navigo_chatgpt, scheme: pattern, who: "Eric and ChatGPT", model: chatgpt, status: idea, fits_pattern: "yes", source: "Claude, 202612120324"}
+  - {name: navigo_perplexity, scheme: pattern, who: "Eric and Perplexity", model: perplexity, status: idea, fits_pattern: "yes", source: "Claude, 202612120324"}
+  - {name: navigo_copilot, scheme: pattern, who: "Eric and GitHub Copilot", model: copilot, status: idea, fits_pattern: "yes", source: "Claude, 202612120324"}
+  - {name: navigo_github-copilot, scheme: pattern, who: "Copilot coding agent on GitHub", platform: github, model: copilot, status: idea, fits_pattern: "yes", source: "Claude, 202612120324"}
+  - {name: navigo_github-claude, scheme: pattern, who: "Claude working on GitHub", platform: github, model: claude, status: idea, fits_pattern: "yes", source: "Claude, 202612120324"}
+  - {name: navigo_code-claude, scheme: pattern, who: "Claude Code sessions", platform: code, model: claude, status: idea, fits_pattern: "yes", source: "Claude, 202612120324"}
+  - {name: navigo_antigravity-gemini, scheme: pattern, who: "Antigravity with Gemini", platform: antigravity, model: gemini, status: idea, fits_pattern: "yes", source: "Claude, 202612120324"}
+  - {name: navigo_antigravity-claude, scheme: pattern, who: "Antigravity with Claude", platform: antigravity, model: claude, status: idea, fits_pattern: "yes", source: "Claude, 202612120324"}
+  - {name: navigo_chrome-claude, scheme: pattern, who: "Claude in Chrome", platform: chrome, model: claude, status: idea, fits_pattern: "yes", source: "Claude, 202612120324"}
+  - {name: navigo_chrome-gemini, scheme: pattern, who: "Gemini (Nano) in Chrome", platform: chrome, model: gemini, status: idea, fits_pattern: "yes", source: "Claude, 202612120324"}
+  - {name: navigo_notebooklm-gemini, scheme: pattern, who: "Gemini notebooks (guess: NotebookLM)", platform: notebooklm, model: gemini, status: idea, fits_pattern: "yes", source: "Claude, 202612120324"}
+  - {name: navigo_gmail-gemini, scheme: pattern, who: "Gemini in Gmail", platform: gmail, model: gemini, status: idea, fits_pattern: "yes", source: "Claude, 202612120324"}
+  - {name: navigo_slack-claude, scheme: pattern, who: "Claude through Slack", platform: slack, model: claude, status: idea, fits_pattern: "yes", source: "Claude, 202612120324"}
+  - {name: navigo_linear-claude, scheme: pattern, who: "Claude through Linear", platform: linear, model: claude, status: idea, fits_pattern: "yes", source: "Claude, 202612120324"}
+  - {name: navigo_jira-claude, scheme: pattern, who: "Claude through Jira", platform: jira, model: claude, status: idea, fits_pattern: "yes", source: "Claude, 202612120324"}
